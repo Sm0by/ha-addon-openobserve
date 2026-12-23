@@ -1,5 +1,5 @@
 name: OpenObserve
-version: "0.2.2"
+version: "0.2.3"
 slug: openobserve
 description: Observability backend for logs, metrics and traces via OpenTelemetry (OTLP)
 url: https://github.com/Sm0by/ha-addon-openobserve
