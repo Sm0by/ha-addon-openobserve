@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- Update OpenObserve from v1.2.0 to v1.3.0 ([release notes](https://github.com/openobserve/openobserve/releases/tag/v1.3.0))
+
 ## 0.2.2
 
 - Update OpenObserve from v1.2.0-rc2 to v1.2.0 ([release notes](https://github.com/openobserve/openobserve/releases/tag/v1.2.0))
